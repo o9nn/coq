@@ -38,7 +38,7 @@ For detailed installation instructions, see [INSTALL](INSTALL).
 Report bugs at: http://coq.inria.fr/bugs
 
 Please include:
-- Caml version used to compile Coq
+- OCaml version used to compile Coq
 - Coq version (`coqtop -v`)
 - Configuration used
 - Complete source example leading to the bug
